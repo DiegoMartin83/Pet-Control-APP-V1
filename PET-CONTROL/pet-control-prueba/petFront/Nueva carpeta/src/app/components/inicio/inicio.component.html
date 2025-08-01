@@ -1,0 +1,125 @@
+<section class="text-center card-body__presentacion bg-image nav__2-bg AlignItems">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark pe-5 w-100 pt-3 pb-1 nav__2">
+    <div class="container nav__2-mobile">
+      <a class="navbar-brand fs-2 fw-bold border border-light border-3 nav__icono" href="#">Pet Control</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu" type="button">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse me-5" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item me-2">
+            <a class="nav-link text-light fs-5 fw-bold btn__nav2 active" href="#caracteristicas">Características</a>
+          </li>
+          <li class="nav-item me-2">
+            <a class="nav-link text-light fs-5 fw-bold btn__nav2" href="#nosotros">Nosotros</a>
+          </li>
+          <li class="nav-item me-2">
+            <a class="nav-link text-light fs-5 fw-bold btn__nav2" href="#servicios">Beneficios</a>
+          </li>
+          <li class="nav-item me-2">
+            <a class="nav-link text-light fs-5 fw-bold btn__nav2" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Presentación -->
+  <div>
+    <h1 class="card-title mt-lg-5 display-1 fw-bolder">Pet Control Software | Gestión Veterinaria</h1>
+    <p class="card-text mt-5 mb-md-5 fs-1">Trabajamos para organizar tu trabajo!</p>
+  </div>
+
+  <a class="btn btn-lg px-5 py-4 text-light rounded-pill btn__presupuesto" routerLink="/auth/login">
+    Ingresar a la web
+  </a>
+
+  <div style="padding-bottom: 50px">
+    <a class="btn fs-2 fw-bold" href="#caracteristicas">
+      <i class="bi bi-arrow-down-circle me-3 fs-2 fw-bolder"></i> Conocé nuestros servicios!!
+    </a>
+  </div>
+</section>
+
+<!-- Sección Características -->
+<section class="p-5 bg-light" id="caracteristicas">
+  <div class="container w-100">
+    <div class="row g-4 card-text justify-content-between">
+      <div class="col-md section__sobre-nosotros">
+        <h2 class="card-title mb-sm-2 mb-lg-1 mb-xl-5 display-4 fw-bolder">Características</h2>
+        <p class="fs-5 parrafo__nosotros">
+          Con Pet Control, usted podrá registrar el control clínico de sus pacientes, hacer un seguimiento exhaustivo, registrar estudios, antecedentes, agendar turnos, y tener todo organizado para garantizar el bienestar de nuestras mascotas.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección Nosotros -->
+<section class="p-5 bg-light" id="nosotros">
+  <div class="container w-100">
+    <div class="row g-4 card-text justify-content-between">
+      <div class="col-md section__sobre-nosotros">
+        <h2 class="card-title mb-sm-2 mb-lg-1 mb-xl-5 display-4 fw-bolder">Nosotros</h2>
+        <p class="fs-4 parrafo__caracteristicas">
+          Somos estudiantes de Sistemas de Información. Creamos este sistema para dar una herramienta rápida y eficaz para el control de clientes y mascotas.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección Beneficios -->
+<section class="p-5 mb-5 section__servicios" id="servicios">
+  <div class="container">
+    <h2 class="card-title mb-sm-2 mb-5 display-4 fw-bolder h2__servicios">Beneficios</h2>
+    <hr>
+    <div class="row text-center g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="card servicios__cards">
+          <div class="card-body">
+            <h3 class="card-title mb-3 fw-bold">Multiplataforma</h3>
+            <p>Accedé desde cualquier dispositivo sin necesidad de planillas físicas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="card servicios__cards">
+          <div class="card-body">
+            <h3 class="card-title mb-3 fw-bold">Control de datos</h3>
+            <p>Llevá el control clínico de tus pacientes de forma ágil y sencilla.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sección Contacto -->
+<section class="p-5 section__bg" id="contacto">
+  <div class="container">
+    <h2 class="card-title mb-lg-5 display-4 fw-bolder">Envianos tu consulta</h2>
+    <form (submit)="contacto()">
+      <div class="row">
+        <div class="col-md-7 contacto__form" id="form">
+          <div class="row">
+            <div class="mb-3">
+              <input class="form-control" [(ngModel)]="contact.nombreyapellido" name="nombreyapellido" placeholder="Nombre y apellido" required>
+            </div>
+            <div class="col-md mb-3">
+              <input class="form-control" [(ngModel)]="contact.email" name="email" placeholder="Email" required>
+            </div>
+            <div class="col-md mb-3">
+              <input class="form-control" [(ngModel)]="contact.telefono" name="telefono" placeholder="Teléfono" required>
+            </div>
+            <div class="mb-2">
+              <textarea class="form-control" [(ngModel)]="contact.consulta" name="consulta" placeholder="Consulta" required></textarea>
+            </div>
+            <button class="btn btn__modal col-12 mt-3" type="submit">Enviar</button>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
