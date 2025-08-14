@@ -13,6 +13,7 @@ import turnosRoutes from './routes/turnosRoutes';
  import authRoutes from './routes/authRoutes';
  import contactUsRoutes from './routes/contactUsRoutes';
  import historiaClinicaRoutes from './routes/historiaClinicaRoutes';
+ import geoRoutes from './routes/geoRoutes';
 import session from 'express-session';
 import dotenv from 'dotenv';
 
@@ -97,6 +98,7 @@ class Server {
 		this.app.use("/estudios",estudiosRoutes); 
 		this.app.use("/contacto", contactUsRoutes);
 		this.app.use("/fichas", historiaClinicaRoutes);
+		this.app.use("/geo", geoRoutes);
 	
 		
     }

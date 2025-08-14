@@ -17,6 +17,7 @@ export class UsersService {
   API_URI_PETS= 'http://localhost:3000/mascotas';
   API_URI_AUX = 'http://localhost:3000/contacto';
   API_URI_HC = 'http://localhost:3000/fichas';
+  API_URI_GEO = 'http://localhost:3000/geo';
 
   constructor(private http: HttpClient, private router: Router) { }
 
@@ -124,5 +125,8 @@ updateTurn(id:number, turno:Turnos): Observable<void>{
 
 
 }
+
+
+
 
 
